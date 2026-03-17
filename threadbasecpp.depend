@@ -1,0 +1,11 @@
+# depslib dependency file v1.0
+1773787970 source:c:\users\ceitelabinfo\documents\threadbasecpp\main.cpp
+	<iostream>
+	<thread>
+	<vector>
+
+1773788041 source:c:\users\ceitelabinfo\documents\threadbasecpp\produtorconsumidor.cpp
+	<iostream>
+	<thread>
+	<mutex>
+
